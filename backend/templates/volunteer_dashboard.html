@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Volunteer Dashboard</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<h1 style="text-align:center;margin-top:30px;">
+Volunteer Dashboard
+</h1>
+
+<table border="1" width="90%" align="center" cellpadding="10">
+
+<tr>
+
+<th>Name</th>
+
+<th>Phone</th>
+
+<th>Location</th>
+
+<th>Disaster</th>
+
+<th>Description</th>
+
+<th>Status</th>
+<th>Action</th>
+
+</tr>
+
+{% for request in requests %}
+
+<tr>
+
+<td>{{ request.name }}</td>
+
+<td>{{ request.phone }}</td>
+
+<td>{{ request.location }}</td>
+
+<td>{{ request.disaster }}</td>
+
+<td>{{ request.description }}</td>
+
+<td>{{ request.status }}</td>
+
+<td>
+    {% if request.status == "Pending" %}
+        <a href="/accept/{{ request.id }}">
+            <button>Accept</button>
+        </a>
+    {% else %}
+        Accepted
+    {% endif %}
+</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+<th>Action</th>

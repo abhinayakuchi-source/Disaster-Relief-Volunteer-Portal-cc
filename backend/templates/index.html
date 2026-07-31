@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disaster Relief Volunteer Portal</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>ReliefConnect</h2>
+
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/contact">Contact</a></li>
+                <li><a href="/login">Login</a></li>
+                <li><a href="/register">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+
+        <h1>Disaster Relief Volunteer Portal</h1>
+
+        <p>
+            Connecting Volunteers, NGOs and Victims
+            during natural disasters using Cloud Computing.
+        </p>
+
+        <div class="buttons">
+
+            <a href="/request-help" class="btn">
+                Request Help
+            </a>
+
+            <a href="/register" class="btn2">
+                Become a Volunteer
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="features">
+
+        <h2>Our Services</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Emergency Support</h3>
+                <p>Victims can quickly request immediate help.</p>
+            </div>
+
+            <div class="card">
+                <h3>Volunteer Network</h3>
+                <p>Volunteers receive and respond to requests.</p>
+            </div>
+
+            <div class="card">
+                <h3>NGO Coordination</h3>
+                <p>NGOs manage rescue operations efficiently.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>
+            © 2026 Disaster Relief Volunteer Portal
+        </p>
+
+    </footer>
+
+</body>
+</html>
