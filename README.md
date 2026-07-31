@@ -1,0 +1,41 @@
+﻿# Disaster-Relief-Volunteer-Portal-cc
+ # Disaster Relief Volunteer Portal
+
+## Project Overview
+The Disaster Relief Volunteer Portal is a cloud computing project developed using Flask and Firebase. It helps victims submit emergency requests and allows volunteers and NGOs to coordinate relief efforts.
+
+## Features
+- User Registration
+- User Login
+- Submit Disaster Help Requests
+- Volunteer Dashboard
+- Victim Dashboard
+- NGO Dashboard
+- Admin Dashboard
+- Firebase Authentication
+- Firestore Database
+
+## Technologies Used
+- Python
+- Flask
+- HTML
+- CSS
+- JavaScript
+- Firebase Authentication
+- Firebase Firestore
+- Git & GitHub
+
+## How to Run
+
+1. Install dependencies:
+   pip install -r requirements.txt
+
+2. Run the application:
+   python app.py
+
+3. Open:
+   http://127.0.0.1:5000
+
+   ## Developer
+   Abhinaya Kuchi
+   
