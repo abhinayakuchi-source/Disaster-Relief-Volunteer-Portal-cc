@@ -1,33 +1,73 @@
-{% extends "base.html" %}
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Disaster Relief Portal</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
 
 
-{% block title %}
-Home
-{% endblock %}
+<body>
 
+<nav>
+    <h2>Disaster Relief Portal</h2>
 
-
-{% block content %}
+    <div>
+        <a href="/">Home</a>
+        <a href="/register">Register</a>
+        <a href="/login">Login</a>
+    </div>
+</nav>
 
 
 <div class="container">
 
+    <h1>Disaster Relief Volunteer Portal</h1>
 
-<h1>Disaster Relief Volunteer Portal</h1>
-
-
-<p>
-Connecting disaster victims, volunteers and NGOs
-for emergency support.
-</p>
+    <p>
+        Connecting disaster victims, volunteers and NGOs
+        for faster emergency support.
+    </p>
 
 
-<button onclick="welcome()">
-Get Started
-</button>
+    <button onclick="welcome()">
+        Get Started
+    </button>
 
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Victims</h3>
+            <p>
+                Request emergency help and track your support.
+            </p>
+        </div>
+
+
+        <div class="card">
+            <h3>Volunteers</h3>
+            <p>
+                Join relief activities and help affected people.
+            </p>
+        </div>
+
+
+        <div class="card">
+            <h3>NGOs</h3>
+            <p>
+                Coordinate resources and manage relief work.
+            </p>
+        </div>
+
+    </div>
 
 </div>
 
 
-{% endblock %}
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
