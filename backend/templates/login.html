@@ -1,31 +1,35 @@
-<!DOCTYPE html>
-<html>
-
-<head>
-
-<title>Login</title>
-
-<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-
-</head>
+<{% extends "base.html" %}
 
 
-<body>
+
+{% block content %}
 
 
-<div class="form-box">
-
-<h2>Login</h2>
+<div class="container">
 
 
-<form>
-
-<input type="email" placeholder="Email">
-
-<input type="password" placeholder="Password">
+<h1>Login</h1>
 
 
-<button>
+<form method="POST" onsubmit="return validateLogin()">
+
+
+
+<input type="email" 
+id="email"
+name="email"
+placeholder="Email">
+
+
+
+<input type="password"
+id="password"
+name="password"
+placeholder="Password">
+
+
+
+<button type="submit">
 Login
 </button>
 
@@ -36,8 +40,4 @@ Login
 </div>
 
 
-<script src="{{ url_for('static', filename='js/script.js') }}"></script>
-
-</body>
-
-</html>
+{% endblock %}

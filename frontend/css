@@ -1,0 +1,50 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#eef5ff;
+}
+
+
+nav{
+    background:#1565c0;
+    padding:20px;
+    color:white;
+}
+
+
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+}
+
+
+.container{
+
+    width:80%;
+    margin:40px auto;
+    padding:30px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 5px 15px gray;
+
+}
+
+
+button{
+
+    background:#1565c0;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+}
+
+
+input,textarea{
+
+    width:90%;
+    padding:12px;
+    margin:10px;
+
+}

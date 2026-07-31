@@ -1,0 +1,38 @@
+function welcome(){
+
+alert("Welcome to Disaster Relief Volunteer Portal");
+
+}
+
+
+function validateRegister(){
+
+let name=document.getElementById("name").value;
+
+if(name==""){
+
+alert("Enter your name");
+return false;
+
+}
+
+return true;
+
+}
+
+
+
+function validateLogin(){
+
+let email=document.getElementById("email").value;
+
+if(email==""){
+
+alert("Enter email");
+return false;
+
+}
+
+return true;
+
+}

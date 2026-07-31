@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>{% block title %}Disaster Relief Portal{% endblock %}</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<nav>
+
+<h2>🚨 Disaster Relief Portal</h2>
+
+<a href="/">Home</a>
+<a href="/register">Register</a>
+<a href="/login">Login</a>
+<a href="/about">About</a>
+<a href="/contact">Contact</a>
+
+</nav>
+
+
+{% block content %}
+
+{% endblock %}
+
+
+<footer>
+
+<p>© 2026 Disaster Relief Volunteer Portal</p>
+
+</footer>
+
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+
+</body>
+
+</html>

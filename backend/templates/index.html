@@ -1,35 +1,33 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Disaster Relief Portal</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-</head>
+{% extends "base.html" %}
 
-<body>
 
-<nav>
-    <h2>Disaster Relief Portal</h2>
-    <a href="/">Home</a>
-    <a href="/register">Register</a>
-    <a href="/login">Login</a>
-</nav>
+{% block title %}
+Home
+{% endblock %}
+
+
+
+{% block content %}
 
 
 <div class="container">
 
+
 <h1>Disaster Relief Volunteer Portal</h1>
 
+
 <p>
-A platform connecting disaster victims, volunteers and NGOs
-for faster emergency support.
+Connecting disaster victims, volunteers and NGOs
+for emergency support.
 </p>
 
-<button onclick="welcome()">Get Started</button>
+
+<button onclick="welcome()">
+Get Started
+</button>
+
 
 </div>
 
 
-<script src="{{ url_for('static', filename='js/script.js') }}"></script>
-
-</body>
-</html>
+{% endblock %}
